@@ -5,7 +5,7 @@
   "version": "2.0.0",
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-plugin-import-x": "4.20.0",
     "eslint-plugin-jest": "29.17.4",
     "globals": "17.15.0",
