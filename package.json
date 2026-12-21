@@ -10,7 +10,7 @@
     "eslint-plugin-jest": "29.17.4",
     "globals": "17.15.0",
     "typescript": "7.0.2",
-    "webpack": "5.113.0",
+    "webpack": "5.114.0",
     "webpack-cli": "7.3.1"
   },
   "repository": {
